@@ -1,4 +1,4 @@
-Generado: 25/12 17:04
+Generado: 25/12 17:14
 Sin actividades en la fecha pedida: muestro el 2026-12-23
 
 === 11:25 · Calentamiento toboganes (2026-12-23) ===
@@ -21,6 +21,7 @@ Umbral bici: 158 ppm
 
 === Hoy 2026-12-25 ===
 Recuperación restante (estimada): 0.0 h
+VO2 máx.: 58.9
 FC en reposo: 42 ppm
 Sueño: 79 · 6h 32m
   Profundo 1h 51m · Ligero 3h 45m · REM 0h 56m · Despierto 0h 04m
