@@ -140,6 +140,8 @@ print(f"\n=== Hoy {hoy} ===")
 if ultimo["horas"] is not None and ultimo["fin"] is not None:
     pasadas = (datetime.now(timezone.utc) - ultimo["fin"]).total_seconds() / 3600
     print(f"Recuperación restante (estimada): {max(0, ultimo['horas'] - pasadas):.1f} h")
+vo2_dia = ultimo["vo2"] or next((f["vo2"] for _, _, f in reversed(fichas) if f["vo2"]), None)
+print("VO2 máx.:", ver(vo2_dia))
 print("FC en reposo:", ver(fc.get("restingHeartRate"), " ppm"))
 puntos = ((sueno.get("sleepScores") or {}).get("overall") or {}).get("value")
 print("Sueño:", ver(puntos), "·", hm(sueno.get("sleepTimeSeconds")))
