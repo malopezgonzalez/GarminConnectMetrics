@@ -10,7 +10,8 @@ FECHA = None              # None = hoy. Para otro día: "2026-12-23"
 ZONA = "Europe/Madrid"    # tu zona horaria
 UMBRAL_NOTIFICADO = 167   # último umbral (ppm) que diste a tu entrenador
 
-RITMO_UMBRAL = "4:00 min/km"  # manual: actualízalo cuando cambie
+RITMO_UMBRAL = "4’00”"      # manual: actualízalo cuando cambie
+POTENCIA_UMBRAL = None    # None = la del reloj; o un número, p. ej. 300
 
 BAJA = {"RECOVERY", "AEROBIC_BASE", "BASE"}
 ALTA = {"TEMPO", "LACTATE_THRESHOLD", "THRESHOLD", "VO2MAX"}
@@ -34,7 +35,7 @@ def intentar(funcion, *args):
 
 
 def leer_fit(contenido):
-    r = {"fc_final": None, "horas": None, "vo2": None, "umbral": None, "fin": None}
+    r = {"fc_final": None, "horas": None, "vo2": None, "umbral": None, "potencia": None, "fin": None}
     with zipfile.ZipFile(io.BytesIO(contenido)) as z:
         nombre = next((n for n in z.namelist() if n.lower().endswith(".fit")), None)
         if nombre is None:
@@ -51,6 +52,8 @@ def leer_fit(contenido):
                     r["fin"] = f.get_value("timestamp")
             elif f.name == "zones_target" and f.has_field("threshold_heart_rate"):
                 r["umbral"] = f.get_value("threshold_heart_rate")
+                if f.has_field("functional_threshold_power"):
+                    r["potencia"] = f.get_value("functional_threshold_power")
             elif f.global_mesg_num == 140:  # mensaje no documentado
                 m = {c.def_num: c.value for c in f.fields}
                 if isinstance(m.get(9), int):
@@ -58,6 +61,11 @@ def leer_fit(contenido):
                 if isinstance(m.get(7), int) and m[7] > 0:
                     r["vo2"] = round(m[7] * 3.5 / 65536, 1)
     return r
+
+
+def linea_ul(ppm, vatios):
+    w = POTENCIA_UMBRAL or vatios
+    return f"!!! UL: {RITMO_UMBRAL}/{ver(ppm)}ppm/{ver(w)}W"
 
 
 def dia_de(a):
@@ -113,17 +121,17 @@ for a, resumen, fit in fichas:
     print(f"\n=== {a['startTimeLocal'][11:16]} · {a.get('activityName', 'Actividad')} ({dia}) ===")
     caida = resumen.get("recoveryHeartRate")
     if caida is not None and fit["fc_final"] is not None:
-        print(f"FC de recuperación: {fit['fc_final'] - caida} ppm a los 2 min "
-              f"(bajó {caida} desde {fit['fc_final']})")
+        print(f"FCR: {fit['fc_final'] - caida}/{caida}")
     else:
-        print("FC de recuperación: —")
-    print("Tiempo de recuperación:", "—" if fit["horas"] is None else f"{fit['horas']:.1f} h")
-    print("VO2 máx.:", ver(fit["vo2"]))
-    print("Umbral de lactato en esa actividad:", ver(fit["umbral"], " ppm"))
+        print("FCR: —")
+    print("Recuperación:", "—" if fit["horas"] is None else f"{round(fit['horas'])}h")
+    print(linea_ul(fit["umbral"], fit["potencia"]))
+    print("!!! VO2max:", "—" if fit["vo2"] is None else round(fit["vo2"]))
     print("FC máxima:", ver(resumen.get("maxHR") and round(resumen["maxHR"]), " ppm"))
 
 print("\n=== Umbral de lactato actual ===")
-print("Carrera:", ver(umbral, " ppm"), "a", RITMO_UMBRAL, "· Bici:", ver(umbral_bici, " ppm"))
+print(linea_ul(umbral, ultimo["potencia"]))
+print("Umbral bici:", ver(umbral_bici, " ppm"))
 if umbral and UMBRAL_NOTIFICADO and umbral != UMBRAL_NOTIFICADO:
     print(f"*** HA CAMBIADO ({UMBRAL_NOTIFICADO} -> {umbral}): avisa a tu entrenador ***")
 
