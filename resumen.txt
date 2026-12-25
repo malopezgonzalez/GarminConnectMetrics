@@ -1,0 +1,29 @@
+Generado: 25/12 16:24
+Sin actividades en la fecha pedida: muestro el 2026-12-23
+
+=== 11:25 · Calentamiento toboganes (2026-12-23) ===
+FC de recuperación: —
+Tiempo de recuperación: 10.4 h
+VO2 máx.: 59.0
+Umbral de lactato en esa actividad: 167 ppm
+FC máxima: 180 ppm
+
+=== 11:38 · 40' toboganes @(Z3 subidas, Z2 bajadas) (2026-12-23) ===
+FC de recuperación: 93 ppm a los 2 min (bajó 71 desde 164)
+Tiempo de recuperación: 31.4 h
+VO2 máx.: 58.9
+Umbral de lactato en esa actividad: 167 ppm
+FC máxima: 164 ppm
+
+=== Umbral de lactato actual ===
+Carrera: 167 ppm a 4:00 min/km · Bici: 158 ppm
+
+=== Hoy 2026-12-25 ===
+Recuperación restante (estimada): 0.0 h
+FC en reposo: 42 ppm
+Sueño: 79 · 6h 32m
+  Profundo 1h 51m · Ligero 3h 45m · REM 0h 56m · Despierto 0h 04m
+VFC: BALANCED · 7 días 87 ms · anoche 84 ms
+Carga aguda/crónica (estimada): 547/551
+Proporción: 0.9
+Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1095 · Aeróbica baja 1045
