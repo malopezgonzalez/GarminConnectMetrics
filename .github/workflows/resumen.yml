@@ -1,0 +1,23 @@
+name: resumen
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  resumen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install garmin-connect-personal-api-python fitdecode tzdata
+      - run: python garmin.py > nuevo.txt && mv nuevo.txt resumen.txt
+        env:
+          GARMIN_PERSONAL_API_KEY: ${{ secrets.GARMIN_PERSONAL_API_KEY }}
+      - run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add resumen.txt
+          git diff --cached --quiet || git commit -m "Actualiza resumen"
+          git push
+          
