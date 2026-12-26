@@ -1,4 +1,4 @@
-Generado: 25/12 23:32
+Generado: 26/12 10:09
 Sin actividades en la fecha pedida: muestro el 2026-12-23
 
 === 11:25 · Calentamiento toboganes (2026-12-23) ===
@@ -19,13 +19,13 @@ FC máxima: 164 ppm
 !!! UL: 4’00”/167ppm/402W
 Umbral bici: 158 ppm
 
-=== Hoy 2026-12-25 ===
+=== Hoy 2026-12-26 ===
 Recuperación restante (estimada): 0.0 h
 VO2 máx.: 58.9
-FC en reposo: 42 ppm
-Sueño: 79 · 6h 32m
-  Profundo 1h 51m · Ligero 3h 45m · REM 0h 56m · Despierto 0h 04m
-VFC: BALANCED · 7 días 87 ms · anoche 84 ms
-Carga aguda/crónica (estimada): 547/551
-Proporción: 0.9
+FC en reposo: 41 ppm
+Sueño: 100 · 7h 58m
+  Profundo 1h 44m · Ligero 4h 00m · REM 2h 14m · Despierto 0h 00m
+VFC: BALANCED · 7 días 87 ms · anoche 85 ms
+Carga aguda/crónica (estimada): 434/532
+Proporción: 0.8
 Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1095 · Aeróbica baja 1045
