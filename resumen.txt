@@ -1,4 +1,5 @@
-Generado: 26/12 18:35
+Generado: 27/12 09:55
+Sin actividades en la fecha pedida: muestro el 2026-12-26
 
 === 10:20 · 40'<5'00" + 30'@4'15" (2026-12-26) ===
 FCR: 115/53
@@ -18,13 +19,13 @@ FC máxima: 151 ppm
 !!! UL: 4’00”/167ppm/402W
 Umbral bici: 158 ppm
 
-=== Hoy 2026-12-26 ===
-Recuperación restante (estimada): 66.7 h
+=== Hoy 2026-12-27 ===
+Recuperación restante (estimada): 51.4 h
 VO2 máx.: 58.7
 FC en reposo: 41 ppm
-Sueño: 100 · 7h 58m
-  Profundo 1h 44m · Ligero 4h 00m · REM 2h 14m · Despierto 0h 00m
-VFC: BALANCED · 7 días 87 ms · anoche 85 ms
-Carga aguda/crónica (estimada): 827/609
-Proporción: 1.3
-Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1360 · Aeróbica baja 1089
+Sueño: 89 · 9h 01m
+  Profundo 1h 39m · Ligero 5h 40m · REM 1h 42m · Despierto 0h 16m
+VFC: BALANCED · 7 días 86 ms · anoche 82 ms
+Carga aguda/crónica (estimada): 675/587
+Proporción: 1.1
+Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1360 · Aeróbica baja 924
