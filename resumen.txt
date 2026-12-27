@@ -1,4 +1,4 @@
-Generado: 27/12 09:55
+Generado: 27/12 10:01
 Sin actividades en la fecha pedida: muestro el 2026-12-26
 
 === 10:20 · 40'<5'00" + 30'@4'15" (2026-12-26) ===
@@ -20,7 +20,7 @@ FC máxima: 151 ppm
 Umbral bici: 158 ppm
 
 === Hoy 2026-12-27 ===
-Recuperación restante (estimada): 51.4 h
+Recuperación restante (estimada): 51.3 h
 VO2 máx.: 58.7
 FC en reposo: 41 ppm
 Sueño: 89 · 9h 01m
