@@ -1,4 +1,4 @@
-Generado: 27/12 18:45
+Generado: 27/12 21:39
 
 === 13:23 · Tarragone Ciclismo (2026-12-27) ===
 FCR: —
@@ -12,7 +12,7 @@ FC máxima: 118 ppm
 Umbral bici: 158 ppm
 
 === Hoy 2026-12-27 ===
-Recuperación restante (estimada): 53.5 h
+Recuperación restante (estimada): 50.6 h
 VO2 máx.: 58.8
 FC en reposo: 41 ppm
 Sueño: 89 · 9h 01m
