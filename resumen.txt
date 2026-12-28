@@ -1,23 +1,30 @@
-Generado: 27/12 21:39
+Generado: 28/12 15:13
 
-=== 13:23 · Tarragone Ciclismo (2026-12-27) ===
+=== 11:29 · Rutina de piernas avanzada (2 se (2026-12-28) ===
 FCR: —
-Recuperación: 59h
-!!! UL: 4’00”/158ppm/196W
+Recuperación: 29h
+!!! UL: 4’00”/167ppm/—W
+!!! VO2max: —
+FC máxima: 153 ppm
+
+=== 11:50 · Tarragone - 30'@5'15" (2026-12-28) ===
+FCR: 77/65
+Recuperación: 53h
+!!! UL: 4’00”/167ppm/402W
 !!! VO2max: 59
-FC máxima: 118 ppm
+FC máxima: 148 ppm
 
 === Umbral de lactato actual ===
-!!! UL: 4’00”/167ppm/196W
+!!! UL: 4’00”/167ppm/402W
 Umbral bici: 158 ppm
 
-=== Hoy 2026-12-27 ===
-Recuperación restante (estimada): 50.6 h
-VO2 máx.: 58.8
+=== Hoy 2026-12-28 ===
+Recuperación restante (estimada): 49.9 h
+VO2 máx.: 59.0
 FC en reposo: 41 ppm
-Sueño: 89 · 9h 01m
-  Profundo 1h 39m · Ligero 5h 40m · REM 1h 42m · Despierto 0h 16m
-VFC: BALANCED · 7 días 86 ms · anoche 82 ms
-Carga aguda/crónica (estimada): 680/588
+Sueño: 94 · 8h 52m
+  Profundo 1h 40m · Ligero 4h 18m · REM 2h 54m · Despierto 0h 06m
+VFC: BALANCED · 7 días 86 ms · anoche 84 ms
+Carga aguda/crónica (estimada): 648/588
 Proporción: 1.1
-Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1360 · Aeróbica baja 924
+Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1360 · Aeróbica baja 944
