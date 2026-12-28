@@ -1,6 +1,6 @@
-Generado: 28/12 15:13
+Generado: 28/12 15:25
 
-=== 11:29 · Rutina de piernas avanzada (2 se (2026-12-28) ===
+=== 11:29 · Rutina de piernas avanzada (1 series) (2026-12-28) ===
 FCR: —
 Recuperación: 29h
 !!! UL: 4’00”/167ppm/—W
@@ -19,7 +19,7 @@ FC máxima: 148 ppm
 Umbral bici: 158 ppm
 
 === Hoy 2026-12-28 ===
-Recuperación restante (estimada): 49.9 h
+Recuperación restante (estimada): 49.7 h
 VO2 máx.: 59.0
 FC en reposo: 41 ppm
 Sueño: 94 · 8h 52m
