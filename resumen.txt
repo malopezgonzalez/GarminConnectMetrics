@@ -1,30 +1,23 @@
-Generado: 30/12 12:27
+Generado: 31/12 14:29
 
-=== 11:09 · Tarragone - 3x(2k@4'11" 3'Reco) (2026-12-30) ===
-FCR: 106/59
-Recuperación: 43h
-!!! UL: 4’00”/167ppm/402W
-!!! VO2max: 59
-FC máxima: 166 ppm
-
-=== 12:08 · Tarragone Carrera (2026-12-30) ===
+=== 12:21 · Tarragone Natación en aguas abiertas (2026-12-31) ===
 FCR: —
-Recuperación: 43h
-!!! UL: 4’00”/167ppm/402W
-!!! VO2max: 59
-FC máxima: 145 ppm
+Recuperación: 19h
+!!! UL: 4’00”/0ppm/—W
+!!! VO2max: —
+FC máxima: 118 ppm
 
 === Umbral de lactato actual ===
-!!! UL: 4’00”/167ppm/402W
+!!! UL: 4’00”/167ppm/—W
 Umbral bici: 158 ppm
 
-=== Hoy 2026-12-30 ===
-Recuperación restante (estimada): 42.9 h
-VO2 máx.: 59.1
-FC en reposo: 41 ppm
-Sueño: 87 · 8h 09m
-  Profundo 1h 20m · Ligero 5h 11m · REM 1h 38m · Despierto 0h 33m
-VFC: BALANCED · 7 días 85 ms · anoche 83 ms
-Carga aguda/crónica (estimada): 830/628
-Proporción: 1.3
-Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1364 · Aeróbica baja 1090
+=== Hoy 2026-12-31 ===
+Recuperación restante (estimada): 16.9 h
+VO2 máx.: —
+FC en reposo: 44 ppm
+Sueño: 80 · 7h 27m
+  Profundo 1h 01m · Ligero 5h 10m · REM 1h 16m · Despierto 0h 43m
+VFC: BALANCED · 7 días 84 ms · anoche 83 ms
+Carga aguda/crónica (estimada): 688/606
+Proporción: 1.1
+Foco de carga (28 días): Anaeróbica 0 · Aeróbica alta 1364 · Aeróbica baja 958
